@@ -87,6 +87,8 @@ Les éprouvettes ont été imprimées sur une **Original Prusa i3 MK3** en utili
 
 Les éprouvettes ont été imprimées avec **l’interface de collage directement sur le plateau**, de sorte que la face collée correspond à la surface de la première couche.
 
+Toutes les pièces ont été produites sur la même imprimante, **une à la fois**. À la fin de chaque impression, le plateau a été retiré de l’imprimante et laissé à refroidir. La pièce n’a été décollée du plateau qu’après refroidissement, afin de limiter le risque de la déformer lorsqu’elle était encore chaude.
+
 ## Éprouvettes
 
 Pour chaque adhésif, **deux assemblages collés** ont été testés. Chaque assemblage réunit **deux pièces imprimées en PETG** par leurs faces circulaires : la série comprend donc **12 assemblages testés et 24 pièces imprimées**. Les identifiants A et B désignent les assemblages d’un même adhésif, et non les deux moitiés d’un assemblage.
@@ -105,9 +107,13 @@ Le fichier STL original de l’éprouvette est disponible dans le dépôt à l�
 
 ### Préparation des surfaces et collage des éprouvettes
 
-Pour tous les systèmes adhésifs, les deux surfaces à assembler ont été abrasées avec du papier sablé **grain 600**, puis nettoyées à l’**alcool isopropylique à 99 %** avant collage.
+Pour tous les systèmes adhésifs, chaque face à coller a été abrasée avec du papier abrasif **en carbure de silicium, grain 600**. La feuille était posée sur une surface plane; la face de PETG y était frottée sous une légère pression suivant une trajectoire circulaire d’environ **60 mm de diamètre**, dans les sens horaire et antihoraire, pendant **10 secondes au total par face, les deux sens confondus**. Les pièces ont ensuite été dépoussiérées, puis nettoyées **deux fois** avec un essuie-tout imbibé d’**alcool isopropylique à 99 %**. Elles ont été laissées à sécher **une journée avant le collage**.
 
-Après application de l’adhésif et assemblage, les éprouvettes ont été **positionnées puis laissées au repos sans pression de serrage appliquée** pendant la polymérisation. La polymérisation a été effectuée à environ **22 °C** et **40 % d’humidité relative**. Toutes les éprouvettes collées ont polymérisé pendant **13 jours avant les essais mécaniques**.
+Les pièces de PETG ont été **appariées au hasard** pour former les assemblages. Les adhésifs ont été mélangés selon les instructions de leur fabricant lorsque cette étape était applicable. L’adhésif a été déposé sur **chacune des deux faces** et réparti sur toute leur surface avec un bâtonnet de bois avant l’assemblage. Après mise en contact, les deux faces ont été frottées l’une contre l’autre pour favoriser le contact et chasser l’air ou l’excès d’adhésif. L’excédent n’a été retiré qu’après le durcissement, **au moins 24 heures après l’assemblage**.
+
+La quantité d’adhésif déposée et l’épaisseur finale du joint n’ont pas été mesurées ni contrôlées quantitativement.
+
+Les assemblages ont été laissés au repos **sans pression de serrage ni poids appliqué** pendant le durcissement, à environ **22 °C** et **40 % d’humidité relative**. Tous les assemblages collés ont durci pendant **13 jours avant les essais mécaniques**.
 
 ## Instrumentation
 
@@ -314,6 +320,7 @@ Plusieurs limites doivent être conservées à l’esprit :
 - les quatre essais CA sont **censurés par la limite du PETG**, et non par rupture du joint ;
 - la vérification fonctionnelle de la clé couvrait environ 3 à 15 N·m, en deçà des couples les plus élevés de cette étude ; elle ne constitue pas un étalonnage traçable, l’incertitude de mesure n’a pas été évaluée formellement et la vitesse d’application du couple aux éprouvettes n’a pas été mesurée ;
 - deux géométries de prise ont été utilisées pendant cette série préliminaire ;
+- la quantité d’adhésif et l’épaisseur finale des joints n’ont pas été quantifiées ;
 - la résistance à l’eau, au vieillissement, aux cycles thermiques et aux ouvertures/fermetures répétées n’est pas encore caractérisée ;
 - la formulation exacte des cyanoacrylates stuck n’est pas documentée et pourrait varier avec l’approvisionnement.
 

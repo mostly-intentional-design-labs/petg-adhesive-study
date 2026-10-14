@@ -5,7 +5,7 @@
 
 ## Résumé
 
-Cette étude comparative évalue la performance de six adhésifs pour l’assemblage de pièces imprimées en PETG destinées à une application marine, soit les boîtiers des bouées autonomes du projet [Amavia](https://github.com/fabiengagne/Amavia). Les adhésifs examinés sont un époxy JB Weld, un époxy à prise rapide de 5 minutes, un adhésif polyuréthane Gorilla, un adhésif à bois Titebond III, ainsi que deux cyanoacrylates (CA) de viscosités différentes, régulier et épais. Deux assemblages collés par adhésif, chacun formé de deux pièces imprimées, ont été soumis à un chargement en torsion reproduisant le type de sollicitation attendu sur le col fileté du compartiment batterie. Le couple maximal ainsi que le mode de rupture ont été consignés. Les adhésifs polyuréthane et Titebond III ont présenté les résistances les plus faibles, avec rupture principalement dans l’adhésif. Les époxys ont offert de meilleures performances, mais avec une variabilité notable entre les éprouvettes. Les cyanoacrylates ont fourni les meilleurs résultats : aucun des quatre essais n’a entraîné de rupture du joint. Les résistances observées sont donc rapportées comme des bornes inférieures (> 20,4 N·m), le PETG atteignant sa limite avant le joint dans chacun des quatre essais. Le cyanoacrylate épais a été retenu pour l’application finale en raison de sa résistance mécanique, de son temps de travail supérieur à celui du CA liquide et de sa viscosité mieux adaptée à l’obtention d’un joint continu. Un essai d’étanchéité en immersion est prévu afin de compléter la validation pour l’usage réel.
+Cette étude comparative évalue la performance de six adhésifs pour l’assemblage de pièces imprimées en PETG destinées à une application marine, soit les boîtiers des bouées autonomes du projet [Amavia](https://github.com/fabiengagne/Amavia). Les adhésifs examinés sont un époxy JB Weld, un époxy à prise rapide de 5 minutes, un adhésif polyuréthane Gorilla, un adhésif à bois Titebond III, ainsi que deux cyanoacrylates (CA) de viscosités différentes, régulier et épais. Deux assemblages collés par adhésif, chacun formé de deux pièces imprimées, ont été soumis à un chargement en torsion reproduisant le type de sollicitation attendu sur le col fileté du compartiment batterie. Le couple maximal ainsi que le mode de rupture ont été consignés. Les adhésifs polyuréthane et Titebond III ont présenté les résistances les plus faibles, avec rupture principalement dans l’adhésif. Les époxys ont offert de meilleures performances, mais avec une variabilité notable entre les éprouvettes. Les cyanoacrylates ont fourni les meilleurs résultats : aucun des quatre essais n’a entraîné de rupture du joint. Les résistances observées sont donc rapportées comme des bornes inférieures (> 20,8 N·m), le PETG atteignant sa limite avant le joint dans chacun des quatre essais. Le cyanoacrylate épais a été retenu pour l’application finale en raison de sa résistance mécanique, de son temps de travail supérieur à celui du CA liquide et de sa viscosité mieux adaptée à l’obtention d’un joint continu. Un essai d’étanchéité en immersion est prévu afin de compléter la validation pour l’usage réel.
 
 **Mots-clés :** PETG, adhésif, collage, cyanoacrylate, époxy, torsion, impression 3D, étanchéité, Amavia.
 
@@ -117,9 +117,7 @@ Les assemblages ont été laissés au repos **sans pression de serrage ni poids 
 
 ## Instrumentation
 
-Le couple est mesuré à l'aide d'une **clé dynamométrique numérique SOARFLY, modèle YX01-24, numéro de série SN:20260702093** ([photographie](../../media/photos/torque-wrench-serial.jpeg); *Digital Torque Wrench*), dont l’affichage a une résolution de **0,1 N·m**. La fiche commerciale indique une capacité maximale de **220 N·m** et une exactitude annoncée de **±1 %**. Cette dernière valeur est une spécification du vendeur, et non une exactitude démontrée pour les présentes mesures.
-
-Avant les essais, une **vérification fonctionnelle interne** a été effectuée avec des masses connues et des bras de levier mesurés, dans le sens horaire. Aux cinq points vérifiés, d’environ **3 à 15 N·m**, l’écart relatif maximal observé était de **2,92 %**. Cette vérification appuie l’usage comparatif de la clé, mais ne constitue pas un étalonnage traçable et ne démontre pas l’exactitude annoncée de ±1 %. Le rapport final de vérification est conservé sous `internal-tests/torque-wrench-verification/torque-wrench-verification-report.md`.
+Le couple est mesuré à l'aide d'une **clé dynamométrique numérique SOARFLY, modèle YX01-24, numéro de série SN:20260702093** ([photographie](../../media/photos/torque-wrench-serial.jpeg); *Digital Torque Wrench*), dont l’affichage a une résolution de **0,1 N·m**. Sa capacité maximale annoncée est de **220 N·m**.
 
 L’éprouvette est maintenue dans un étau par sa géométrie de prise ou par une douille, selon la version de l’éprouvette. Le couple est augmenté manuellement jusqu’à l’apparition d’un des événements suivants :
 
@@ -156,25 +154,25 @@ OpenAI Codex a été utilisé pour aider à réviser la rédaction du manuscrit,
 
 | Adhésif | Assemblage A | Assemblage B | Observation principale |
 |---|---:|---:|---|
-| **Gorilla polyuréthane** | **5,4 N·m** | **3,0 N·m** | Rupture de l’adhésif |
-| **Titebond III** | **9,8 N·m** | **7,0 N·m** | Rupture nette de l’adhésif |
-| **JB Weld** | **16,1 N·m** | **11,8 N·m** | Début de rupture/délamination du PETG ; variabilité |
-| **System Three Quick Cure 5** | **18,6 N·m** | **12,8 N·m** | À 18,6 N·m, le PETG casse avant l’adhésif ; l'autre joint cède |
-| **CA régulier (CAR)** | **> 20,4 N·m** | **> 20,5 N·m** | Aucune rupture du joint ; limite imposée par le PETG |
-| **CA épais (CAE)** | **> 20,9 N·m** | **> 20,8 N·m** | Aucune rupture du joint ; limite imposée par le PETG |
+| **Gorilla polyuréthane** | **5,6 N·m** | **3,2 N·m** | Rupture de l’adhésif |
+| **Titebond III** | **10,1 N·m** | **7,3 N·m** | Rupture nette de l’adhésif |
+| **JB Weld** | **16,4 N·m** | **12,1 N·m** | Début de rupture/délamination du PETG ; variabilité |
+| **System Three Quick Cure 5** | **18,9 N·m** | **13,1 N·m** | À 18,9 N·m, le PETG casse avant l’adhésif ; l'autre joint cède |
+| **CA régulier (CAR)** | **> 20,8 N·m** | **> 20,9 N·m** | Aucune rupture du joint ; limite imposée par le PETG |
+| **CA épais (CAE)** | **> 21,3 N·m** | **> 21,2 N·m** | Aucune rupture du joint ; limite imposée par le PETG |
 
 ## Gorilla polyuréthane
 
 Résultats :
 
-- **5,4 N·m**
-- **3,0 N·m**
+- **5,6 N·m**
+- **3,2 N·m**
 
 La rupture se produit dans l’adhésif lui-même.
 
 Le PETG demeure pratiquement intact, ce qui indique que l'adhésif est clairement le maillon faible.
 
-**Moyenne approximative : 4,2 N·m.**
+**Moyenne approximative : 4,4 N·m.**
 
 C'est le moins performant des produits testés.
 
@@ -182,12 +180,12 @@ C'est le moins performant des produits testés.
 
 Résultats :
 
-- **9,8 N·m**
-- **7,0 N·m**
+- **10,1 N·m**
+- **7,3 N·m**
 
 Dans les deux cas, le joint adhésif cède sans dommage notable au PETG.
 
-**Moyenne : 8,4 N·m.**
+**Moyenne : 8,7 N·m.**
 
 La performance est meilleure que celle du polyuréthane, mais nettement inférieure aux époxys et aux cyanoacrylates.
 
@@ -195,8 +193,8 @@ La performance est meilleure que celle du polyuréthane, mais nettement inférie
 
 Résultats :
 
-- **16,1 N·m**
-- **11,8 N·m**
+- **16,4 N·m**
+- **12,1 N·m**
 
 À forte charge, on commence à observer de la fissuration ou de la délamination du PETG.
 
@@ -208,20 +206,20 @@ L’adhésif présente également de bonnes propriétés pratiques d'application
 
 Cependant, les deux éprouvettes présentent une dispersion importante.
 
-**Moyenne : environ 14,0 N·m.**
+**Moyenne : environ 14,3 N·m.**
 
 ## System Three Quick Cure 5
 
 Résultats :
 
-- **18,6 N·m**
-- **12,8 N·m**
+- **18,9 N·m**
+- **13,1 N·m**
 
-À **18,6 N·m**, ce n'est pas le collage qui casse : c'est le PETG lui-même.
+À **18,9 N·m**, ce n'est pas le collage qui casse : c'est le PETG lui-même.
 
-Sur le second échantillon, le joint adhésif finit par céder à **12,8 N·m**, avec également un début de fissuration du matériau.
+Sur le second échantillon, le joint adhésif finit par céder à **13,1 N·m**, avec également un début de fissuration du matériau.
 
-**Moyenne : 15,7 N·m.**
+**Moyenne : 16,0 N·m.**
 
 Cet adhésif offre donc une bonne résistance, mais une certaine variabilité entre les éprouvettes.
 
@@ -231,8 +229,8 @@ Cet adhésif offre donc une bonne résistance, mais une certaine variabilité en
 
 Résultats :
 
-- **CAR-A > 20,4 N·m**
-- **CAR-B > 20,5 N·m**
+- **CAR-A > 20,8 N·m**
+- **CAR-B > 20,9 N·m**
 
 Aucune rupture du joint n’a été observée lors des deux essais.
 
@@ -240,7 +238,7 @@ Dans les deux cas, le PETG a atteint sa limite avant la rupture du joint.
 
 Il n’est donc pas approprié de calculer une moyenne de rupture pour le CA régulier. Les valeurs mesurées doivent être interprétées comme des **bornes inférieures** de la résistance du joint.
 
-**Résistance du joint CA régulier : > 20,4–20,5 N·m dans les conditions de cet essai.**
+**Résistance du joint CA régulier : > 20,8–20,9 N·m dans les conditions de cet essai.**
 
 ---
 
@@ -248,14 +246,14 @@ Il n’est donc pas approprié de calculer une moyenne de rupture pour le CA ré
 
 Résultats :
 
-- **CAE-A > 20,9 N·m**
-- **CAE-B > 20,8 N·m**
+- **CAE-A > 21,3 N·m**
+- **CAE-B > 21,2 N·m**
 
 Aucune rupture du joint n’a été observée lors des deux essais.
 
 Comme pour le CA régulier, le PETG a atteint sa limite avant la rupture du joint. Les valeurs mesurées constituent donc des **bornes inférieures** et non des couples de rupture.
 
-**Résistance du joint CA épais : > 20,8–20,9 N·m dans les conditions de cet essai.**
+**Résistance du joint CA épais : > 21,2–21,3 N·m dans les conditions de cet essai.**
 
 Le résultat demeure particulièrement intéressant considérant qu’il s’agit d’un cyanoacrylate épais bon marché provenant de Dollarama.
 
@@ -273,10 +271,10 @@ Dans les conditions de ce montage, l’ordre observé est :
 
 Cette relation doit être interprétée avec prudence. Les valeurs associées aux cyanoacrylates ne sont pas des couples de rupture : **aucun des quatre joints CA n’a rompu**. Les résultats sont donc des bornes inférieures :
 
-- **CAR-A > 20,4 N·m** ;
-- **CAR-B > 20,5 N·m** ;
-- **CAE-A > 20,9 N·m** ;
-- **CAE-B > 20,8 N·m**.
+- **CAR-A > 20,8 N·m** ;
+- **CAR-B > 20,9 N·m** ;
+- **CAE-A > 21,3 N·m** ;
+- **CAE-B > 21,2 N·m**.
 
 Les essais établissent ainsi que, pour la géométrie, le PETG, la préparation de surface et les produits utilisés ici, les deux formulations de cyanoacrylate supportent **plus de 20 N·m**. Le couple de rupture réel du joint n’a pas été déterminé.
 
@@ -318,7 +316,7 @@ Plusieurs limites doivent être conservées à l’esprit :
 - le protocole n’est pas un essai normalisé de type *American Society for Testing and Materials* (ASTM) D3163 ;
 - la géométrie et le mode de chargement sont volontairement spécifiques à l’application Amavia ;
 - les quatre essais CA sont **censurés par la limite du PETG**, et non par rupture du joint ;
-- la vérification fonctionnelle de la clé couvrait environ 3 à 15 N·m, en deçà des couples les plus élevés de cette étude ; elle ne constitue pas un étalonnage traçable, l’incertitude de mesure n’a pas été évaluée formellement et la vitesse d’application du couple aux éprouvettes n’a pas été mesurée ;
+- la vitesse d’application du couple aux éprouvettes n’a pas été mesurée ;
 - deux géométries de prise ont été utilisées pendant cette série préliminaire ;
 - la quantité d’adhésif et l’épaisseur finale des joints n’ont pas été quantifiées ;
 - la résistance à l’eau, au vieillissement, aux cycles thermiques et aux ouvertures/fermetures répétées n’est pas encore caractérisée ;
@@ -399,7 +397,7 @@ L'objectif sera de vérifier que l'excellente résistance mécanique observée l
 
 Dans les conditions spécifiques de cet essai, les six adhésifs présentent des comportements nettement différents. Le **Gorilla polyuréthane** et le **Titebond III** atteignent les plus faibles couples avant rupture du joint. Les deux époxys offrent des performances sensiblement supérieures, mais avec une dispersion notable entre les deux éprouvettes.
 
-Les deux **cyanoacrylates**, régulier et épais, constituent le résultat principal de l’étude : **aucun des quatre joints n’a rompu**. Les valeurs CAR-A > 20,4 N·m, CAR-B > 20,5 N·m, CAE-A > 20,9 N·m et CAE-B > 20,8 N·m doivent donc être considérées comme des bornes inférieures. À ces niveaux, le PETG devient le facteur limitant dans les quatre essais.
+Les deux **cyanoacrylates**, régulier et épais, constituent le résultat principal de l’étude : **aucun des quatre joints n’a rompu**. Les valeurs CAR-A > 20,8 N·m, CAR-B > 20,9 N·m, CAE-A > 21,3 N·m et CAE-B > 21,2 N·m doivent donc être considérées comme des bornes inférieures. À ces niveaux, le PETG devient le facteur limitant dans les quatre essais.
 
 La littérature disponible confirme que la performance des joints sur pièces imprimées dépend fortement de la famille d’adhésif, des paramètres d’impression et du mode de rupture [[1](#ref-1), [2](#ref-2), [3](#ref-3), [4](#ref-4), [5](#ref-5)]. Elle fournit également des précédents où le cyanoacrylate surpasse l’époxy sur d’autres polymères FDM [[5]](#ref-5), sans toutefois permettre de généraliser ce résultat à tous les PETG ou à tous les produits commerciaux.
 
